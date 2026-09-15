@@ -79,18 +79,15 @@ examples.
 
 ## Provenance + license
 
-The wake-phrase model is **trained entirely in-house** by Elephant
-Enterprises LLC (d/b/a VoxRT) on **100% synthetic data** — TTS-
+The wake-phrase model is **trained entirely in-house** by Wiseport Ltd. (trading as VoxRT) on synthetic data — TTS-
 generated positive utterances ("Hey Assistant" in voice-cloned
 variants), decomposed hard-negative categories (isolated keywords,
 competitor wake-words, phonetic rhymes, onset-overlap words, non-
 speech audio), augmented with real-world RIR + background-noise
-sources at training time. No upstream model checkpoints, no
-copyleft or attribution obligations on the weights themselves.
+sources at training time. The weights are not derived from third-party model checkpoints subject to attribution or copyleft requirements.
 
 The `.vxrt` artefact is distributed under the **VoxRT proprietary
-license** — see [`LICENSE`](LICENSE). Redistribution as part of an
-unmodified `voxrt-wake-word-{ios,android}` library is permitted
+license** — see [`LICENSE`](LICENSE). Redistribution as incorporated into applications or products that use an applicable VoxRT SDK or runtime is permitted
 without per-installation fees; reverse engineering or extracting
 the unencrypted weights is not. Contact help@voxrt.com for custom
 phrase models, multi-phrase detection, or licensing terms beyond
